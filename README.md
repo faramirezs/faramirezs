@@ -32,6 +32,7 @@ I turn manual operations into reliable, traceable systems. Backend services, API
 
 ### Systems & 42 curriculum
 
+- **[webserv](https://github.com/johdac/42berlin_webserv)** - team HTTP/1.1 server in C++98: request processing, POST and multipart parsing, dynamic error pages, integration tests and a CI/CD workflow. 16 merged PRs in the team repo
 - **[minishell](https://github.com/faramirezs/minishell)** ★1 - Unix shell in C: pipes, redirections, signals and process control
 - **[printf](https://github.com/faramirezs/printf)** ★1 - printf reimplementation in C: variadic functions, format specifiers, hexadecimal output
 - **[FdF](https://github.com/faramirezs/FdF)** - 3D wireframe terrain renderer with MiniLibX, isometric projection and Bresenham lines
@@ -44,7 +45,6 @@ I turn manual operations into reliable, traceable systems. Backend services, API
 |---|---|
 | [iii-hq/workers #690](https://github.com/iii-hq/workers/pull/690) | New Rust provider worker behind `llm-router`: SSE streaming, live model discovery, auth and error taxonomy, reasoning-effort mapping, tool calling and structured output. Merged upstream. |
 | [career-ops-hq/career-ops](https://github.com/career-ops-hq/career-ops/pulls?q=is%3Apr+author%3Afaramirezs+is%3Amerged) | Five merged PRs: two job-board providers, LaTeX page-format handling, a linear-time ATS style scanner, and a T1 encoding fix for CV text layers. |
-| [johdac/42berlin_webserv](https://github.com/johdac/42berlin_webserv/pulls?q=is%3Apr+author%3Afaramirezs+is%3Amerged) | Sixteen merged PRs on a team HTTP server: request processing, POST and multipart parsing, dynamic error pages, integration tests and a CI/CD workflow. |
 
 ## Tech
 
