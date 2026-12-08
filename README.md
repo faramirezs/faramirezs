@@ -1,7 +1,9 @@
 # Alejandro Ramírez
-**Automation & Integrations Engineer** · Berlin
+**Software engineer** · Berlin
 
-I turn manual operations into reliable, traceable systems. Backend services, API integrations, and the developer tools that keep them running.
+I build backend services and the automation and infrastructure around them. I work directly with internal and external customers: I find the pain point behind the request, prototype it, and validate it with them before committing to a build. I own the work end to end, and I design the failure paths, not just the happy path.
+
+Ex-founder of a legal-tech platform used by more than 50,000 people. Trained at 42 Berlin.
 
 [Portfolio](https://soyalejo.com) · [LinkedIn](https://www.linkedin.com/in/alejandro-ramirez-automation/)
 
